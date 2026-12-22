@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.18)
+project(alicemod_aegis_native LANGUAGES CXX)
+find_package(JNI REQUIRED)
+add_library(alicemod_aegis SHARED aegis_native.cpp)
+target_include_directories(alicemod_aegis PRIVATE ${JNI_INCLUDE_DIRS})
+target_compile_features(alicemod_aegis PRIVATE cxx_std_17)
+set_target_properties(alicemod_aegis PROPERTIES CXX_VISIBILITY_PRESET hidden VISIBILITY_INLINES_HIDDEN YES)

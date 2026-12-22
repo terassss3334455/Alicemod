@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "NSN",
+    " N "
+  ],
+  "key": {
+    "N": { "item": "minecraft:nether_star" },
+    "S": { "item": "minecraft:netherite_sword" }
+  },
+  "result": {
+    "item": "alicemod:sovereign_blade_trial",
+    "count": 1
+  }
+}

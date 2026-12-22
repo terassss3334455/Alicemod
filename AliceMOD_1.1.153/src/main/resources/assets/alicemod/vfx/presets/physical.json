@@ -1,0 +1,12 @@
+{
+  "id": "physical",
+  "primary": "#F6D5A6",
+  "secondary": "#B7C3D6",
+  "accent": "#FFFFFF",
+  "modules": [
+    "shockwave",
+    "mask",
+    "noise",
+    "scan"
+  ]
+}

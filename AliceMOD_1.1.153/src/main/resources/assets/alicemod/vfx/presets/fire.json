@@ -1,0 +1,13 @@
+{
+  "id": "fire",
+  "primary": "#FF6A24",
+  "secondary": "#FFD34D",
+  "accent": "#FFF2CF",
+  "modules": [
+    "universal_glow",
+    "energy_flow",
+    "noise",
+    "gradient",
+    "emissive"
+  ]
+}

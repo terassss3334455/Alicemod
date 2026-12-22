@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "alicemod:item/nameless_sovereign_blade"
+  }
+}

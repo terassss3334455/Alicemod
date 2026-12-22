@@ -1,0 +1,21 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "builtin/entity",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        162.99,
+        66.68,
+        -105.96
+      ],
+      "translation": [
+        -1.5,
+        0,
+        -0.75
+      ]
+    }
+  },
+  "textures": {
+    "particle": "item/alicemodelstexture2"
+  }
+}

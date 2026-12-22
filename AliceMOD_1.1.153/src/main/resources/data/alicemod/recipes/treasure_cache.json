@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["GGG","GCD","GGG"],"key":{"G":{"item":"minecraft:gold_ingot"},"C":{"item":"minecraft:chest"},"D":{"item":"minecraft:diamond"}},"result":{"item":"alicemod:treasure_cache"}}

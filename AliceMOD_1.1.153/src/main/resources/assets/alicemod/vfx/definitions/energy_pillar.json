@@ -1,0 +1,62 @@
+{
+  "id": "energy_pillar",
+  "network_id": 17,
+  "duration_ticks": 32,
+  "preset": "holy",
+  "layers": [
+    {
+      "shader": "emissive",
+      "shape": "pillar",
+      "color": "$accent",
+      "color_end": "$primary",
+      "start_tick": 0,
+      "duration_ticks": -1,
+      "opacity": 0.9,
+      "opacity_end": 0.0,
+      "intensity": 2.3,
+      "scale": 0.75,
+      "scale_end": 1.2,
+      "rotation": 0.0,
+      "rotation_speed": 0.0,
+      "animation_speed": 1.0,
+      "noise_strength": 0.14,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "gradient",
+      "shape": "spiral",
+      "color": "$primary",
+      "color_end": "$secondary",
+      "start_tick": 0,
+      "duration_ticks": 30,
+      "opacity": 0.62,
+      "opacity_end": 0.0,
+      "intensity": 1.6,
+      "scale": 0.8,
+      "scale_end": 1.35,
+      "rotation": 0.0,
+      "rotation_speed": 1.2,
+      "animation_speed": 1.0,
+      "noise_strength": 0.14,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "bloom",
+      "shape": "ring",
+      "color": "$accent",
+      "color_end": "$primary",
+      "start_tick": 1,
+      "duration_ticks": 24,
+      "opacity": 0.45,
+      "opacity_end": 0.0,
+      "intensity": 2.7,
+      "scale": 0.8,
+      "scale_end": 1.85,
+      "rotation": 0.0,
+      "rotation_speed": 0.0,
+      "animation_speed": 1.0,
+      "noise_strength": 0.14,
+      "easing": "ease_out"
+    }
+  ]
+}

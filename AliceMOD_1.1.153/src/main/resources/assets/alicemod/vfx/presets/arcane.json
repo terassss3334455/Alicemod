@@ -1,0 +1,13 @@
+{
+  "id": "arcane",
+  "primary": "#B36CFF",
+  "secondary": "#42D9F3",
+  "accent": "#FFF3FF",
+  "modules": [
+    "energy_flow",
+    "noise",
+    "fresnel",
+    "gradient",
+    "uv_animation"
+  ]
+}

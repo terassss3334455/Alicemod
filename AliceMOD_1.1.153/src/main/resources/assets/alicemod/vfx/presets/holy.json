@@ -1,0 +1,13 @@
+{
+  "id": "holy",
+  "primary": "#FFF2B8",
+  "secondary": "#65DFFF",
+  "accent": "#FFFFFF",
+  "modules": [
+    "universal_glow",
+    "bloom",
+    "fresnel",
+    "gradient",
+    "emissive"
+  ]
+}

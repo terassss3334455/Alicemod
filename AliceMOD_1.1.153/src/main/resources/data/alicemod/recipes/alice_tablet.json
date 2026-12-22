@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["IRI","GLG","IRI"],"key":{"I":{"item":"minecraft:iron_ingot"},"R":{"item":"minecraft:redstone"},"G":{"item":"minecraft:glass_pane"},"L":{"item":"minecraft:lapis_lazuli"}},"result":{"item":"alicemod:alice_tablet"}}

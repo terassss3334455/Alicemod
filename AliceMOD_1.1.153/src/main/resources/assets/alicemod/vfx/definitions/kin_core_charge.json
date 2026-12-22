@@ -1,0 +1,52 @@
+{
+  "id": "kin_core_charge",
+  "duration_ticks": 52,
+  "preset": "energy",
+  "layers": [
+    {
+      "shader": "emissive",
+      "shape": "orb",
+      "color": "#FFFFFF",
+      "color_end": "#6DEBFF",
+      "scale": 0.8,
+      "scale_end": 4.2,
+      "opacity": 0.95,
+      "opacity_end": 0.12,
+      "intensity": 4.0,
+      "rotation_speed": 0.22,
+      "noise_strength": 0.24,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "energy_flow",
+      "shape": "ring",
+      "color": "#51E2FF",
+      "color_end": "#FFFFFF",
+      "scale": 1.2,
+      "scale_end": 5.4,
+      "opacity": 0.8,
+      "opacity_end": 0,
+      "intensity": 2.5,
+      "rotation_speed": -0.38,
+      "noise_strength": 0.28,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "noise",
+      "shape": "spiral",
+      "color": "#F5FFFF",
+      "color_end": "#54D9FF",
+      "scale": 2.0,
+      "scale_end": 7.0,
+      "opacity": 0.72,
+      "opacity_end": 0,
+      "intensity": 2.4,
+      "rotation_speed": 0.2,
+      "noise_strength": 0.4,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "targets": ["bright", "blurA", "blurB", "swap"],
+  "passes": [
+    { "name": "alicemod:bright_pass", "intarget": "minecraft:main", "outtarget": "bright" },
+    {
+      "name": "alicemod:gaussian_blur",
+      "intarget": "bright",
+      "outtarget": "blurA",
+      "uniforms": [{ "name": "Direction", "values": [1.0, 0.0] }]
+    },
+    {
+      "name": "alicemod:gaussian_blur",
+      "intarget": "blurA",
+      "outtarget": "blurB",
+      "uniforms": [{ "name": "Direction", "values": [0.0, 1.0] }]
+    },
+    {
+      "name": "alicemod:bloom_composite",
+      "intarget": "minecraft:main",
+      "outtarget": "swap",
+      "auxtargets": [
+        { "name": "BloomSampler", "id": "blurB" },
+        { "name": "NoiseSampler", "id": "alicemod:textures/effect/vfx_noise.png", "bilinear": false }
+      ]
+    },
+    { "name": "minecraft:blit", "intarget": "swap", "outtarget": "minecraft:main" }
+  ]
+}

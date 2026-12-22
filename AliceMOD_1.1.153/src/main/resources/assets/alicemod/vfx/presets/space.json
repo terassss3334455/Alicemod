@@ -1,0 +1,13 @@
+{
+  "id": "space",
+  "primary": "#7A55FF",
+  "secondary": "#071C68",
+  "accent": "#D8F8FF",
+  "modules": [
+    "distortion",
+    "refraction",
+    "noise",
+    "fresnel",
+    "scan"
+  ]
+}

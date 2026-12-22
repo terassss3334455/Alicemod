@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "alicemod:block/alice_grave"
+    },
+    "facing=east": {
+      "model": "alicemod:block/alice_grave",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "alicemod:block/alice_grave",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "alicemod:block/alice_grave",
+      "y": 270
+    }
+  }
+}

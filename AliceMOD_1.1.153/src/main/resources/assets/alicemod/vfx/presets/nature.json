@@ -1,0 +1,13 @@
+{
+  "id": "nature",
+  "primary": "#54E69A",
+  "secondary": "#2EAFC2",
+  "accent": "#E5FFD4",
+  "modules": [
+    "universal_glow",
+    "energy_flow",
+    "noise",
+    "gradient",
+    "dissolve"
+  ]
+}

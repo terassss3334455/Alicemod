@@ -1,0 +1,37 @@
+{
+  "id": "kin_tentacle_burst",
+  "duration_ticks": 40,
+  "preset": "lightning",
+  "layers": [
+    {
+      "shader": "energy_flow",
+      "shape": "spiral",
+      "color": "#45E8FF",
+      "color_end": "#FFFFFF",
+      "scale": 1.0,
+      "scale_end": 5.0,
+      "opacity": 0.92,
+      "opacity_end": 0,
+      "intensity": 2.8,
+      "rotation_speed": 0.42,
+      "noise_strength": 0.28,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "shockwave",
+      "shape": "ring",
+      "color": "#E4FFFF",
+      "color_end": "#79DFFF",
+      "scale": 1.0,
+      "scale_end": 4.0,
+      "opacity": 0.9,
+      "opacity_end": 0,
+      "intensity": 3.5,
+      "rotation_speed": -0.25,
+      "noise_strength": 0.14,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    }
+  ]
+}
