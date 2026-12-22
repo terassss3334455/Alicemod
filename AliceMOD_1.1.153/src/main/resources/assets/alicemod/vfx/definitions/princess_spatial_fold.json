@@ -1,0 +1,52 @@
+{
+  "id": "princess_spatial_fold",
+  "duration_ticks": 50,
+  "preset": "space",
+  "layers": [
+    {
+      "shader": "distortion",
+      "shape": "aura",
+      "color": "#7F8CFF",
+      "color_end": "#FFFFFF",
+      "scale": 3.0,
+      "scale_end": 10.0,
+      "opacity": 0.8,
+      "opacity_end": 0,
+      "intensity": 2.8,
+      "rotation_speed": 0.3,
+      "noise_strength": 0.4,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "refraction",
+      "shape": "ring",
+      "color": "#C9F8FF",
+      "color_end": "#FFFFFF",
+      "scale": 4.0,
+      "scale_end": 13.0,
+      "opacity": 0.9,
+      "opacity_end": 0,
+      "intensity": 3.0,
+      "rotation_speed": -0.4,
+      "noise_strength": 0.3,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "dissolve",
+      "shape": "shards",
+      "color": "#FFFFFF",
+      "color_end": "#8B7CFF",
+      "scale": 4.0,
+      "scale_end": 12.0,
+      "opacity": 0.8,
+      "opacity_end": 0,
+      "intensity": 2.3,
+      "rotation_speed": 0.16,
+      "noise_strength": 0.7,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    }
+  ]
+}

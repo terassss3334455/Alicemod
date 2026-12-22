@@ -1,0 +1,13 @@
+{
+  "id": "lightning",
+  "primary": "#46CFFF",
+  "secondary": "#8275FF",
+  "accent": "#FFFFFF",
+  "modules": [
+    "universal_glow",
+    "energy_flow",
+    "noise",
+    "scan",
+    "emissive"
+  ]
+}

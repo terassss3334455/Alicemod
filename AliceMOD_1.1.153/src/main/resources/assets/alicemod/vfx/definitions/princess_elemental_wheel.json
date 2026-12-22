@@ -1,0 +1,70 @@
+{
+  "id": "princess_elemental_wheel",
+  "duration_ticks": 56,
+  "preset": "arcane",
+  "layers": [
+    {
+      "shader": "distortion",
+      "shape": "ring",
+      "color": "#9CF6FF",
+      "color_end": "#FFFFFF",
+      "scale": 1.2,
+      "scale_end": 18.0,
+      "opacity": 0.86,
+      "opacity_end": 0.02,
+      "intensity": 3.2,
+      "rotation_speed": 0.12,
+      "noise_strength": 0.42,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "energy_flow",
+      "shape": "ring",
+      "color": "#FF7A42",
+      "color_end": "#E9A7FF",
+      "scale": 5.0,
+      "scale_end": 13.5,
+      "opacity": 0.8,
+      "opacity_end": 0.0,
+      "intensity": 2.8,
+      "rotation_speed": -0.21,
+      "noise_strength": 0.25,
+      "duration_ticks": -1,
+      "start_tick": 4,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "fresnel",
+      "shape": "spiral",
+      "color": "#6CCFFF",
+      "color_end": "#FFF4B0",
+      "scale": 3.0,
+      "scale_end": 16.0,
+      "opacity": 0.76,
+      "opacity_end": 0.0,
+      "intensity": 2.6,
+      "rotation_speed": 0.32,
+      "noise_strength": 0.33,
+      "duration_ticks": -1,
+      "start_tick": 7,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "bloom",
+      "shape": "flare",
+      "color": "#FFFFFF",
+      "color_end": "#B4F7FF",
+      "scale": 0.8,
+      "scale_end": 7.0,
+      "opacity": 0.9,
+      "opacity_end": 0.0,
+      "intensity": 4.2,
+      "rotation_speed": 0.0,
+      "noise_strength": 0.1,
+      "duration_ticks": -1,
+      "start_tick": 12,
+      "easing": "ease_out"
+    }
+  ]
+}

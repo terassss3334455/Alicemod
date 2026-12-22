@@ -1,0 +1,17 @@
+{
+  "blend": { "func": "add", "srcrgb": "one", "dstrgb": "zero", "srcalpha": "one", "dstalpha": "zero" },
+  "vertex": "alicemod:aurora",
+  "fragment": "alicemod:bloom_composite",
+  "attributes": ["Position"],
+  "samplers": [
+    { "name": "DiffuseSampler" },
+    { "name": "BloomSampler" },
+    { "name": "NoiseSampler" }
+  ],
+  "uniforms": [
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1] },
+    { "name": "InSize", "type": "float", "count": 2, "values": [1,1] },
+    { "name": "OutSize", "type": "float", "count": 2, "values": [1,1] },
+    { "name": "BloomStrength", "type": "float", "count": 1, "values": [0.88] }
+  ]
+}

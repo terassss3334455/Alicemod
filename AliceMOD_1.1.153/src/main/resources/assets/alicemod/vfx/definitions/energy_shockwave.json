@@ -1,0 +1,62 @@
+{
+  "id": "energy_shockwave",
+  "network_id": 13,
+  "duration_ticks": 24,
+  "preset": "physical",
+  "layers": [
+    {
+      "shader": "shockwave",
+      "shape": "shockwave",
+      "color": "$primary",
+      "color_end": "$accent",
+      "start_tick": 0,
+      "duration_ticks": -1,
+      "opacity": 0.9,
+      "opacity_end": 0.0,
+      "intensity": 1.8,
+      "scale": 0.7,
+      "scale_end": 2.4,
+      "rotation": 0.0,
+      "rotation_speed": 0.0,
+      "animation_speed": 1.0,
+      "noise_strength": 0.14,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "distortion",
+      "shape": "ring",
+      "color": "$accent",
+      "color_end": "$secondary",
+      "start_tick": 2,
+      "duration_ticks": 18,
+      "opacity": 0.58,
+      "opacity_end": 0.0,
+      "intensity": 1.6,
+      "scale": 0.6,
+      "scale_end": 1.95,
+      "rotation": 0.0,
+      "rotation_speed": 0.0,
+      "animation_speed": 1.0,
+      "noise_strength": 0.3,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "noise",
+      "shape": "shards",
+      "color": "$secondary",
+      "color_end": "$accent",
+      "start_tick": 2,
+      "duration_ticks": 20,
+      "opacity": 0.68,
+      "opacity_end": 0.0,
+      "intensity": 1.6,
+      "scale": 0.9,
+      "scale_end": 1.75,
+      "rotation": 0.0,
+      "rotation_speed": 0.0,
+      "animation_speed": 1.0,
+      "noise_strength": 0.5,
+      "easing": "ease_out"
+    }
+  ]
+}

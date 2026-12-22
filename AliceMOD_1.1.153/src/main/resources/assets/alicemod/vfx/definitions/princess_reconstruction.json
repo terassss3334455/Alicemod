@@ -1,0 +1,52 @@
+{
+  "id": "princess_reconstruction",
+  "duration_ticks": 100,
+  "preset": "arcane",
+  "layers": [
+    {
+      "shader": "energy_flow",
+      "shape": "ring",
+      "color": "#73DEFF",
+      "color_end": "#FFFFFF",
+      "scale": 4.0,
+      "scale_end": 18.0,
+      "opacity": 0.9,
+      "opacity_end": 0,
+      "intensity": 2.8,
+      "rotation_speed": 0.12,
+      "noise_strength": 0.2,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "fresnel",
+      "shape": "spiral",
+      "color": "#C2A4FF",
+      "color_end": "#F7FAFF",
+      "scale": 2.0,
+      "scale_end": 16.0,
+      "opacity": 0.85,
+      "opacity_end": 0,
+      "intensity": 2.4,
+      "rotation_speed": -0.22,
+      "noise_strength": 0.4,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "bloom",
+      "shape": "pillar",
+      "color": "#FFFFFF",
+      "color_end": "#70E5FF",
+      "scale": 3.0,
+      "scale_end": 8.0,
+      "opacity": 0.8,
+      "opacity_end": 0,
+      "intensity": 3.8,
+      "rotation_speed": 0,
+      "noise_strength": 0.12,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    }
+  ]
+}

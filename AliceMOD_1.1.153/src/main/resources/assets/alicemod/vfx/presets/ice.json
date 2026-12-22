@@ -1,0 +1,13 @@
+{
+  "id": "ice",
+  "primary": "#8CEBFF",
+  "secondary": "#518DFF",
+  "accent": "#FFFFFF",
+  "modules": [
+    "universal_glow",
+    "fresnel",
+    "dissolve",
+    "gradient",
+    "emissive"
+  ]
+}

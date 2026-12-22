@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "AEA",
+    "ONO",
+    "ADA"
+  ],
+  "key": {
+    "A": { "item": "alicemod:ancient_artifact" },
+    "E": { "item": "minecraft:ender_eye" },
+    "N": { "item": "minecraft:nether_star" },
+    "O": { "item": "minecraft:obsidian" },
+    "D": { "item": "alicemod:blue_archive_diamond" }
+  },
+  "result": {
+    "item": "alicemod:binah_summon_relic",
+    "count": 1
+  }
+}

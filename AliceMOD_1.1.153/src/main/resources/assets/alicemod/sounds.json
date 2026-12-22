@@ -1,0 +1,110 @@
+{
+  "princess_reconstruct": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_reconstruct",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_erasure": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_erasure",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_charge": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_charge",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_phase_shift": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_phase_shift",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_discharge": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_discharge",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_kin_erupt": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_kin_erupt",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_kin_lash": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_kin_lash",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_kin_core": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_kin_core",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_elemental": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_elemental",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_danmaku": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_danmaku",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "princess_meteor": {
+    "sounds": [
+      {
+        "name": "alicemod:princess_meteor",
+        "volume": 1.0,
+        "pitch": 1.0
+      }
+    ]
+  },
+  "nameless_end_ritual": {
+    "subtitle": "subtitle.alicemod.nameless_end_ritual",
+    "sounds": [
+      {
+        "name": "alicemod:music/nameless_end_ritual",
+        "stream": true
+      }
+    ]
+  }
+}

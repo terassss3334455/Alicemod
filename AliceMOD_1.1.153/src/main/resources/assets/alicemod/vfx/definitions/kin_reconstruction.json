@@ -1,0 +1,37 @@
+{
+  "id": "kin_reconstruction",
+  "duration_ticks": 44,
+  "preset": "energy",
+  "layers": [
+    {
+      "shader": "dissolve",
+      "shape": "sphere",
+      "color": "#37E5FF",
+      "color_end": "#FFFFFF",
+      "scale": 0.4,
+      "scale_end": 3.2,
+      "opacity": 0.92,
+      "opacity_end": 0,
+      "intensity": 2.2,
+      "rotation_speed": 0.14,
+      "noise_strength": 0.45,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "bloom",
+      "shape": "shockwave",
+      "color": "#8BF5FF",
+      "color_end": "#FFFFFF",
+      "scale": 0.4,
+      "scale_end": 5.2,
+      "opacity": 0.82,
+      "opacity_end": 0,
+      "intensity": 3.3,
+      "rotation_speed": 0.2,
+      "noise_strength": 0.22,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    }
+  ]
+}

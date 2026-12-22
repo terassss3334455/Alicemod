@@ -1,0 +1,13 @@
+{
+  "id": "dark",
+  "primary": "#4622A8",
+  "secondary": "#170D3C",
+  "accent": "#C58BFF",
+  "modules": [
+    "noise",
+    "distortion",
+    "dissolve",
+    "fresnel",
+    "emissive"
+  ]
+}

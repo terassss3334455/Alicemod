@@ -1,0 +1,13 @@
+{
+  "id": "energy",
+  "primary": "#43D9FF",
+  "secondary": "#8A64FF",
+  "accent": "#FFFFFF",
+  "modules": [
+    "universal_glow",
+    "bloom",
+    "energy_flow",
+    "fresnel",
+    "emissive"
+  ]
+}

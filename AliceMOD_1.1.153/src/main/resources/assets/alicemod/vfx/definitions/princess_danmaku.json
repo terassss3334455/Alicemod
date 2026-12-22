@@ -1,0 +1,54 @@
+{
+  "id": "princess_danmaku",
+  "duration_ticks": 44,
+  "preset": "energy",
+  "layers": [
+    {
+      "shader": "energy_flow",
+      "shape": "spiral",
+      "color": "#B7F9FF",
+      "color_end": "#8D76FF",
+      "scale": 2.0,
+      "scale_end": 15.0,
+      "opacity": 0.82,
+      "opacity_end": 0.0,
+      "intensity": 3.0,
+      "rotation_speed": 0.46,
+      "noise_strength": 0.28,
+      "duration_ticks": -1,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "noise",
+      "shape": "flare",
+      "color": "#FFFFFF",
+      "color_end": "#72DAFF",
+      "scale": 1.0,
+      "scale_end": 11.0,
+      "opacity": 0.9,
+      "opacity_end": 0.0,
+      "intensity": 3.4,
+      "rotation_speed": -0.2,
+      "noise_strength": 0.58,
+      "duration_ticks": -1,
+      "start_tick": 3,
+      "easing": "ease_out"
+    },
+    {
+      "shader": "shockwave",
+      "shape": "ring",
+      "color": "#8CEBFF",
+      "color_end": "#FFFFFF",
+      "scale": 2.0,
+      "scale_end": 19.0,
+      "opacity": 0.72,
+      "opacity_end": 0.0,
+      "intensity": 2.7,
+      "rotation_speed": 0.0,
+      "noise_strength": 0.16,
+      "duration_ticks": -1,
+      "start_tick": 6,
+      "easing": "ease_out"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "alicemod:item/nameless_aegis_chestplate"
+  }
+}
